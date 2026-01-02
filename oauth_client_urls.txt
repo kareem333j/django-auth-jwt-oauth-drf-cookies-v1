@@ -1,0 +1,25 @@
+-------------------------------------------------------------------------------
+# Google oauth url -> The client registers through it
+https://accounts.google.com/o/oauth2/v2/auth/oauthchooseaccount?scope=openid%20email%20profile&response_type=id_token&client_id=YOUR_GOOGLE_CLIENT_ID&redirect_uri=http%3A%2F%2Flocalhost%3A5173&nonce=1234&service=lso&o2v=2&flowName=GeneralOAuthFlow
+## EX:
+https://accounts.google.com/o/oauth2/v2/auth/oauthchooseaccount?scope=openid%20email%20profile&response_type=id_token&client_id=9424209735-i69dqr7kmkptahe1vtuuhml8057op3bc.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A5173&nonce=1234&service=lso&o2v=2&flowName=GeneralOAuthFlow
+
+
+-------------------------------------------------------------------------------
+# Facebook oauth url -> The client registers through it
+https://www.facebook.com/v15.0/dialog/oauth?client_id=YOUR_FACEBOOK_APP_ID&redirect_uri=FACEBOOK_REDIRECT_URI&scope=email,public_profile
+## EX:
+https://www.facebook.com/v15.0/dialog/oauth?client_id=1952714798729563&redirect_uri=http://localhost:8000/&scope=email,public_profile
+
+
+-------------------------------------------------------------------------------
+# X oauth url -> The client registers through it
+https://x.com/i/oauth2/authorize?response_type=code&client_id=YOUR_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI&scope=tweet.read%20users.read%20follows.read%20follows.write&state=state&code_challenge=challenge&code_challenge_method=plain
+## EX:
+https://x.com/i/oauth2/authorize?response_type=code&client_id=b42PYzA2T0NWTk5wc3NzQkdLVDg6MTpjaQ&redirect_uri=http://localhost:5500/&scope=tweet.read%20users.read%20follows.read%20follows.write&state=state&code_challenge=challenge&code_challenge_method=plain
+
+-------------------------------------------------------------------------------
+# Github oauth url -> The client registers through it
+https://github.com/login/oauth/authorize?client_id=YOUR_GITHUB_CLIENT_ID&redirect_uri=YOUR_REDIRECT_URI&scope=user:email
+## EX:
+https://github.com/login/oauth/authorize?client_id=Ov24li9W930jKlsOgKPF&redirect_uri=http://localhost:5500/&scope=user:email
