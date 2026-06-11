@@ -154,7 +154,7 @@ These URLs are used by the frontend to initiate OAuth login flows.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/django-auth-jwt-oauth-drf-cookies-v1.git
+git clone https://github.com/kareem333j/django-auth-jwt-oauth-drf-cookies-v1.git
 cd django-auth-jwt-oauth-drf-cookies-v1/backend
 ```
 
